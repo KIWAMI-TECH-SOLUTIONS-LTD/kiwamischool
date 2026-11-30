@@ -709,6 +709,38 @@ a.sm-item:hover u{color:#fff}
 .cf-reopen{
   border:1.5px solid rgba(255,255,255,.35);
 }
+/* === Anchor offset fix: sticky header stack (marquee + topbar + nav) no longer hides section tops === */
+:root{--hdr-h:134px;}
+html{scroll-padding-top:calc(var(--hdr-h) - 24px);}
+.topbar{top:var(--marquee-h,37px);}
+nav{top:calc(var(--marquee-h,37px) + var(--topbar-h,37px));}
+section[id],div[id="student-offer"]{scroll-margin-top:0;}
+
+/* === Why Us: fit on one screen (desktop) === */
+@media(min-width:961px){
+  .why{padding:48px 6vw 32px;min-height:calc(100vh - var(--hdr-h) + 24px);display:flex;align-items:center;}
+  .why>.sec-inner{width:100%;}
+  .why-layout{margin-top:0;gap:0 64px;grid-template-columns:1.15fr 1fr;align-items:center;}
+  .why-left{display:contents;}
+  .why-left>.sec-label{grid-column:1;grid-row:1;margin-bottom:10px;}
+  .why-left .big-text{grid-column:1;grid-row:2;font-size:clamp(26px,3.1vw,42px);margin-bottom:14px;}
+  .why-left .big-text br{display:none;}
+  .why-left>p{grid-column:1;grid-row:3;font-size:14.5px;line-height:1.65;margin-bottom:0;}
+  .why-right{grid-column:2;grid-row:1/4;gap:12px;align-self:center;}
+  .wbox{padding:18px 20px;}
+  .wbox-num{font-size:34px;margin-bottom:4px;}
+  .wbox-lbl{font-size:13px;}
+  .why-points{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px;padding-top:22px;border-top:1px solid var(--border);}
+  .wp-icon{width:38px;height:38px;font-size:16px;}
+  .wp-title{font-size:14px;}
+  .wp-body{font-size:13px;line-height:1.55;}
+}
+/* === Bootcamp / footer separation === */
+@media(min-width:961px){
+  .bootcamp{padding:56px 6vw;}
+}
+footer{border-top:4px solid var(--yellow);}
+@media(min-width:961px) and (max-width:1500px){.why-points{padding-right:84px;}}
 </style>
 </head>
 <body>
@@ -726,16 +758,16 @@ a.sm-item:hover u{color:#fff}
 <div class="student-marquee" onclick="location.href='beginners.html'" style="cursor:pointer;">
   <div class="student-marquee-track">
     <a class="sm-item sm-new" href="course.html?id=applied-ai-agents-n8n" onclick="event.stopPropagation()"><strong>New course</strong> — Learn AI: No-Code/Low-Code · Applied AI Agents with n8n · <u>Apply now →</u> <span class="sm-sep"></span></a>
-      <span class="sm-item"><strong>Student Bootcamp</strong> — Introduction to Software Testing · Special student offer <span class="sm-sep"></span></span>
+      <span class="sm-item"><strong>Student Offer</strong> — Introduction to Software Testing · Discounted for students <span class="sm-sep"></span></span>
       <span class="sm-item">Are you a university or college student? Break into Software Testing today <span class="sm-sep"></span></span>
       <span class="sm-item">Certificate upon completion · Mentorship included · Real QA project experience <span class="sm-sep"></span></span>
-      <span class="sm-item"><strong>Student Bootcamp</strong> — Special student offer · Click to learn more <span class="sm-sep"></span></span>
+      <span class="sm-item"><strong>Student Offer</strong> — Discounted Introduction to Software Testing · Click to learn more <span class="sm-sep"></span></span>
 
     <a class="sm-item sm-new" href="course.html?id=applied-ai-agents-n8n" onclick="event.stopPropagation()">🔥 <strong>New course</strong> — Learn AI: No-Code/Low-Code · Applied AI Agents with n8n · <u>Apply now →</u> <span class="sm-sep"></span></a>
-    <span class="sm-item">🎓 <strong>Student Bootcamp</strong> — Introduction to Software Testing · Special student offer <span class="sm-sep"></span></span>
+    <span class="sm-item">🎓 <strong>Student Offer</strong> — Introduction to Software Testing · Discounted for students <span class="sm-sep"></span></span>
     <span class="sm-item">🎯 Are you a university or college student? Break into Software Testing today <span class="sm-sep"></span></span>
     <span class="sm-item">✅ Certificate upon completion · Mentorship included · Real QA project experience <span class="sm-sep"></span></span>
-    <span class="sm-item">🚀 <strong>Student Bootcamp</strong> — Special student offer · Click to learn more <span class="sm-sep"></span></span>
+    <span class="sm-item">🚀 <strong>Student Offer</strong> — Discounted Introduction to Software Testing · Click to learn more <span class="sm-sep"></span></span>
   </div>
 </div>
 
@@ -830,7 +862,7 @@ a.sm-item:hover u{color:#fff}
   <div class="attachment-inner">
     <div class="attachment-left">
       <p class="attachment-tag">Special Offer</p>
-      <h2 class="attachment-title">Student Bootcamp</h2>
+      <h2 class="attachment-title">Student Discount</h2>
       <p class="attachment-sub">Are you a university or college student looking to break into Software Testing?</p>
       <p class="attachment-price">Grab our discounted <strong>Introduction to Software Testing Course</strong> as a student.</p>
       <a href="course.html?id=intro-testing" class="attachment-btn">Apply Now</a>
@@ -875,7 +907,7 @@ a.sm-item:hover u{color:#fff}
     <div class="why-layout">
       <div class="why-left">
         <div class="sec-label">Why Kiwami School</div>
-        <div class="big-text">Training that<br>actually gets<br>you <i>hired.</i></div>
+        <div class="big-text">Training that <br>actually gets <br>you <i>hired.</i></div>
         <p>We don't just teach theory. Every course is built and delivered by working QA engineers, the same people who test production systems at companies across Kenya and East Africa today.</p>
         <div class="why-points">
           <div class="wp"><div class="wp-icon">🎯</div><div><div class="wp-title">Curriculum built from job descriptions</div><div class="wp-body">Every tool and technique we teach is something employers are actively asking for in QA job ads right now.</div></div></div>
@@ -912,9 +944,9 @@ a.sm-item:hover u{color:#fff}
   <div class="bc-inner">
     <div>
       <div class="bc-label">Intensive Program · Limited Seats</div>
-      <div class="bc-title">Fullstack QA<br><i>Bootcamp 2026</i></div>
+      <div class="bc-title">Fullstack QA<br><i>Bootcamp 2027</i></div>
       <div class="bc-details">
-        <div class="bc-detail">📅 <strong>October 2026</strong></div>
+        <div class="bc-detail">📅 <strong>January 2027</strong></div>
         <div class="bc-detail">📍 <strong>Virtual &amp; Hybrid</strong></div>
         <div class="bc-detail">🎓 <strong>Instructor-Led</strong></div>
       </div>
@@ -996,6 +1028,27 @@ document.addEventListener('click', e => {
   if (mobileMenu.classList.contains('open') && !mobileMenu.contains(e.target) && !hamburger.contains(e.target)) closeMenu();
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+/* === Anchor offset fix: measure the sticky header stack so it works on desktop + mobile === */
+(function(){
+  const root=document.documentElement;
+  const q=sel=>document.querySelector(sel);
+  function measure(){
+    const m=q('.student-marquee'),t=q('.topbar'),n=q('nav');
+    const mh=m?m.offsetHeight:0, th=t?t.offsetHeight:0, nh=n?n.offsetHeight:0;
+    root.style.setProperty('--marquee-h',mh+'px');
+    root.style.setProperty('--topbar-h',th+'px');
+    root.style.setProperty('--hdr-h',(mh+th+nh)+'px');
+  }
+  measure();
+  window.addEventListener('resize',measure);
+  window.addEventListener('load',()=>{
+    measure();
+    // content (course cards, images) loads after first paint and shifts sections; re-align if arriving via #hash
+    if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)setTimeout(()=>el.scrollIntoView(),150);}
+  });
+  if(window.ResizeObserver){const ro=new ResizeObserver(measure);['.student-marquee','.topbar','nav'].forEach(s=>{const e=q(s);if(e)ro.observe(e);});}
+})();
+
 
 // ── COURSE RENDER ──────────────────────────────────────────
 const CATS = ['beginner','intermediate','automation','performance','security','istqb','bootcamps','specialist'];
