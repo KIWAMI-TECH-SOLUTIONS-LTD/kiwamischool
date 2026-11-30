@@ -271,19 +271,22 @@ footer{background:var(--ink);padding:64px 6vw 32px;}
 .ch-blob{display:none}
 @media(max-width:960px){.course-hero::before{background-position:62% 30%}.course-hero::after{background:rgba(14,30,66,.84)}}
 
-/* WhatsApp in Kiwami blue + whitish borders on both floating buttons */
-.wa-float{
-  background:var(--blue);
-  color:#fff;
-  border:1.5px solid rgba(255,255,255,.35);
-  box-shadow:0 4px 14px rgba(21,43,94,.45);
-}
-.wa-float:hover{
-  background:var(--blue-dark);
-  box-shadow:0 10px 28px rgba(21,43,94,.55);
-}
+.wa-float{background:#25D366;color:#fff;border:0;box-shadow:0 4px 14px rgba(37,211,102,.4)}
+.wa-float:hover{background:#1ebe5d;box-shadow:0 10px 28px rgba(37,211,102,.55)}
 .cf-reopen{
   border:1.5px solid rgba(255,255,255,.35);
+}
+
+/* WhatsApp above Need help */
+.wa-float{right:24px;bottom:140px}
+.cf-reopen{right:24px;bottom:88px}          /* clears the mobile enroll bar */
+@media(min-width:961px){
+  .wa-float{bottom:84px}
+  .cf-reopen{bottom:28px}
+}
+@media(max-width:560px){
+  .wa-float{right:20px}
+  .cf-reopen{right:20px}
 }
 </style>
 </head>
@@ -318,8 +321,8 @@ footer{background:var(--ink);padding:64px 6vw 32px;}
     <li><a href="index.html#courses">Courses</a></li>
     <li><a href="index.html#why">Why Us</a></li>
     <li><a href="index.html#testimonials">Alumni</a></li>
-    <li><a href="https://kiwamitech.com/sqasummit2026/" target="_blank">SQA Summit 2026</a></li>
     <li><a href="index.html#bootcamp">Bootcamp</a></li>
+    <li><a href="https://kiwamitech.com/sqasummit2026/" target="_blank">SQA Summit 2026</a></li>
   </ul>
   <div class="nav-right">
     <a href="https://learning.kiwamitech.com/" class="btn-ghost" target="_blank">Login to LMS</a>

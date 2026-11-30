@@ -20,7 +20,7 @@ const COURSES = {
     tagline: "No tech background needed. Learn testing fundamentals, write test cases, report bugs and work in Agile teams in 8 weeks.",
     description: "Get a solid foundation in software testing concepts, methodologies, and real-world QA practices. This course is designed for career changers, fresh graduates, and anyone curious about breaking into the tech industry through quality assurance.",
     price: 14999,
-    duration: "8 weeks",
+    duration: "2 months",
     cohort: "auto",
     mode: "Virtual · Instructor-Led",
     rating: 4.7,
@@ -1243,3 +1243,13 @@ Object.keys(SPECIALIST_PHOTOS).forEach(id => {
 // Optional: nudge the crop if the person ends up hidden behind the price card
 // if (COURSES["aws-practitioner"])      COURSES["aws-practitioner"].heroX = "18vw";
 // if (COURSES["applied-ai-agents-n8n"]) COURSES["applied-ai-agents-n8n"].heroX = "18vw";
+
+// Show "Manual Testing + AI" bootcamp before the Fullstack bootcamp
+(function(){
+  const keys = Object.keys(COURSES);
+  keys.splice(keys.indexOf("bootcamp-manual-ai"), 1);
+  keys.splice(keys.indexOf("bootcamp-2026"), 0, "bootcamp-manual-ai");
+  const copy = { ...COURSES };
+  keys.forEach(k => delete COURSES[k]);
+  keys.forEach(k => { COURSES[k] = copy[k]; });
+})();

@@ -174,7 +174,7 @@ h1 i{font-style:italic;color:var(--yellow);}
 .card-tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:flex-start;}
 .tag{font-size:10px;font-weight:700;padding:3px 9px;border-radius:6px;letter-spacing:.3px;font-family:var(--font2);}
 .tag-pop{background:#fff4ed;color:#c44d10;}
-.tag-istqb{background:var(--blue-light);color:var(--blue);}
+.tag-istqb{background:var(--green-light);color:#0a7a52;border:1px solid rgba(14,159,110,.22)}
 .tag-hot{background:#fff0f0;color:#b52525;}
 .tag-new{background:var(--green-light);color:#0a7a52;}
 .card-title{font-family:var(--font2);font-size:17px;font-weight:800;color:var(--ink);margin-bottom:10px;line-height:1.25;}
@@ -253,8 +253,8 @@ footer{background:var(--ink);padding:64px 6vw 32px;}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
 .footer-bottom p{font-size:13px;color:rgba(255,255,255,.28);}
 
-.wa-float{position:fixed;bottom:24px;right:24px;z-index:999;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;font-size:15px;padding:14px 22px 14px 18px;border-radius:50px;text-decoration:none;box-shadow:0 6px 24px rgba(37,211,102,.45);transition:all .25s;font-family:var(--font);}
-.wa-float:hover{background:#1ebe5d;transform:translateY(-3px);box-shadow:0 10px 32px rgba(37,211,102,.55);}
+.wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
+.wa-float:hover{background:#1ebe5d;transform:translateY(-3px);box-shadow:0 10px 32px rgba(37,211,102,.55)}
 .wa-float svg{width:22px;height:22px;flex-shrink:0;}
 
 .path-label{font-family:var(--font2);font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin:16px 0 10px}
@@ -339,7 +339,7 @@ footer{background:var(--ink);padding:64px 6vw 32px;}
   .footer-top{grid-template-columns:1fr;gap:32px;}
   footer{padding:48px 5vw 28px;}
   .wa-float span{display:none;}
-  .wa-float{padding:16px;border-radius:50%;bottom:20px;right:20px;}
+  .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 }
 @media(max-width:400px){
   h1{letter-spacing:-1px;}
@@ -472,20 +472,20 @@ a.sm-item:hover u{color:#fff}
 .path-cta{padding:10px 18px;font-size:13.5px}
 
 /* Floating buttons: stacked bottom-right, compact. Help sits below WhatsApp */
-.wa-float{right:14px;bottom:56px;padding:8px 14px 8px 11px;font-size:13px;gap:7px;box-shadow:0 4px 14px rgba(37,211,102,.4)}
+.wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 .wa-float svg{width:18px;height:18px}
 .cf-reopen{right:14px;left:auto;bottom:14px;padding:7px 13px;font-size:12px;gap:6px;box-shadow:0 4px 14px rgba(21,43,94,.3)}
 
 /* Short laptop screens: icon-only so they can never reach the cards */
 @media(max-height:700px) and (min-width:961px){
   .wa-float span,.cf-reopen .cfr-full{display:none}
-  .wa-float{padding:9px;bottom:58px}
+  .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
   .cf-reopen{padding:9px 10px}
 }
 
 /* Phones */
 @media(max-width:640px){
-  .wa-float{padding:11px;right:14px;bottom:60px}
+  .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
   .wa-float span{display:none}
   .cf-reopen{right:14px;bottom:14px;padding:8px 12px;font-size:11.5px}
 }
@@ -569,11 +569,11 @@ a.sm-item:hover u{color:#fff}
 }
 
 /* Keep the WhatsApp button sitting just above it */
-.wa-float{bottom:62px;}
+.wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 
 @media(max-width:640px){
   .cf-reopen{font-size:12px;padding:9px 14px;}
-  .wa-float{bottom:62px;}
+  .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 }
 
 /* ===== Floating buttons: same size, stacked bottom-right ===== */
@@ -603,18 +603,18 @@ a.sm-item:hover u{color:#fff}
 .cf-reopen .cfr-text{display:none !important;}
 
 /* WhatsApp sits just above, label always visible */
-.wa-float{bottom:64px;}
+.wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 .wa-float span{display:inline !important;}
 .wa-float svg{width:18px;height:18px;}
 
 /* Short laptop screens and phones: keep the same compact size */
 @media(max-height:700px) and (min-width:961px){
   .wa-float,.cf-reopen{padding:0 16px;}
-  .wa-float{bottom:64px;}
+  .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 }
 @media(max-width:640px){
   .wa-float,.cf-reopen{height:38px;min-width:116px;padding:0 14px;font-size:12px;border-radius:50px;}
-  .wa-float{bottom:60px;}
+  .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
 }
 
 /* ===== Pathway cards: less blur, more photo ===== */
@@ -693,17 +693,12 @@ a.sm-item:hover u{color:#fff}
   .course-listing{grid-template-columns:1fr}
 }
 
-/* WhatsApp button in Kiwami blue */
-.wa-float{
-  background:var(--blue);
-  color:#fff;
-  border:1.5px solid rgba(255,255,255,.35);   /* keeps it visible on the dark hero */
-  box-shadow:0 4px 14px rgba(21,43,94,.45);
-}
-.wa-float:hover{
-  background:var(--blue-dark);
-  box-shadow:0 10px 28px rgba(21,43,94,.55);
-}
+/* WhatsApp: green */
+.wa-float{background:#25D366;color:#fff;border:0;box-shadow:0 4px 14px rgba(37,211,102,.4)}
+.wa-float:hover{background:#1ebe5d;box-shadow:0 10px 28px rgba(37,211,102,.55)}
+
+/* ISTQB pill: green */
+.course-listing .card .pill.pill-istqb{background:#0b8a5f;border-color:#0b8a5f;color:#fff;font-weight:700}
 
 /* Need help button: same whitish border as WhatsApp */
 .cf-reopen{
@@ -741,6 +736,35 @@ section[id],div[id="student-offer"]{scroll-margin-top:0;}
 }
 footer{border-top:4px solid var(--yellow);}
 @media(min-width:961px) and (max-width:1500px){.why-points{padding-right:84px;}}
+
+/* WhatsApp: fixed, stacked above the Need help button */
+.wa-float{
+  position:fixed;
+  right:14px;
+  bottom:62px;              /* help button: 14px offset + 40px height + 8px gap */
+  z-index:998;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  height:40px;
+  min-width:124px;
+  padding:0 16px;
+  border-radius:50px;
+  background:#25D366;
+  color:#fff;
+  border:1.5px solid rgba(255,255,255,.35);
+  font:700 13px var(--font);
+  text-decoration:none;
+  white-space:nowrap;
+  box-shadow:0 4px 14px rgba(37,211,102,.4);
+  transition:all .25s;
+}
+.wa-float:hover{background:#1ebe5d;transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,211,102,.55)}
+.wa-float svg{width:18px;height:18px;flex-shrink:0}
+@media(max-width:640px){
+  .wa-float{height:38px;min-width:116px;padding:0 14px;font-size:12px;bottom:60px}
+}
 </style>
 </head>
 <body>
@@ -784,8 +808,8 @@ footer{border-top:4px solid var(--yellow);}
     <li><a href="#courses">Courses</a></li>
     <li><a href="#why">Why Us</a></li>
     <li><a href="#testimonials">Alumni</a></li>
-    <li><a href="https://kiwamitech.com/sqasummit2026/" target="_blank">SQA Summit 2026</a></li>
     <li><a href="#bootcamp">Bootcamp</a></li>
+    <li><a href="https://kiwamitech.com/sqasummit2026/" target="_blank">SQA Summit 2026</a></li>
     <!-- <li><a href="hub.html">Kiwami Tech Hub</a></li> -->
   </ul>
   <div class="nav-right">
@@ -802,8 +826,8 @@ footer{border-top:4px solid var(--yellow);}
   <a href="#courses" onclick="closeMenu()">Courses</a>
   <a href="#why" onclick="closeMenu()">Why Us</a>
   <a href="#testimonials" onclick="closeMenu()">Alumni</a>
-  <a href="https://kiwamitech.com/sqasummit2026/" target="_blank">SQA Summit 2026</a>
   <a href="#bootcamp" onclick="closeMenu()">Bootcamp</a>
+  <a href="https://kiwamitech.com/sqasummit2026/" target="_blank">SQA Summit 2026</a>
   <a href="hub.html">Kiwami Tech Hub</a>
   <div class="mobile-menu-btns">
     <a href="https://learning.kiwamitech.com/" class="btn-ghost" target="_blank">Login to LMS</a>
@@ -830,7 +854,7 @@ footer{border-top:4px solid var(--yellow);}
           <div class="trust-face" style="background:linear-gradient(135deg,var(--accent),var(--yellow));">FO</div>
           <div class="trust-face" style="background:linear-gradient(135deg,var(--sky),var(--green));">+</div>
         </div>
-        <div class="trust-txt"><strong>50+ graduates</strong><br>Trained across East Africa &amp; beyond</div>
+        <div class="trust-txt"><strong>120+ graduates</strong><br>Trained across East Africa &amp; beyond</div>
       </div>
     </div>
 
@@ -1002,7 +1026,7 @@ footer{border-top:4px solid var(--yellow);}
 
 <a href="https://wa.me/254110436849" class="wa-float" target="_blank" rel="noopener">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.523 5.847L.057 23.882a.5.5 0 0 0 .606.663l6.266-1.643A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 0 1-5.032-1.389l-.36-.214-3.733.979.995-3.636-.234-.374A9.808 9.808 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
-  <span>WhatsApp</span>
+  <span>Chat on WhatsApp</span>
 </a>
 
 <button class="cf-reopen" onclick="cfReopenManual()" aria-label="Need help choosing a course?">
@@ -1055,12 +1079,14 @@ const CATS = ['beginner','intermediate','automation','performance','security','i
 
 function getCourses(f){
   const all = Object.values(COURSES);
-  return f === 'all' ? all : all.filter(c => c.categories && c.categories.includes(f));
+  const filtered = f === 'all' ? all : all.filter(c => c.categories && c.categories.includes(f));
+  if(f === 'bootcamps') { const priority = ['bootcamp-manual-ai','bootcamp-2026']; filtered.sort((a,b)=>priority.indexOf(a.id)>=0 && priority.indexOf(b.id)>=0 ? priority.indexOf(a.id)-priority.indexOf(b.id) : (priority.indexOf(a.id)<0?1:0)); }
+  return filtered;
 }
 
 function cardHTML(c){
   const tags = (c.tags||[]).map(t=>`<span class="tag ${t.cls}">${t.label}</span>`).join('');
-  const toolPill = c.tool ? `<span class="pill">${c.tool}</span>` : '';
+  const toolPill = c.tool ? `<span class="pill${/istqb/i.test(c.tool) ? ' pill-istqb' : ''}">${c.tool}</span>` : '';
 
   const top = c.thumb
   ? `<div class="card-thumb"><img src="${c.thumb}" alt="" loading="lazy" decoding="async" width="640" height="357"></div>`
