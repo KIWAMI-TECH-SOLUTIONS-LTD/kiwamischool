@@ -209,6 +209,21 @@ footer{background:var(--ink);padding:64px 6vw 32px;}
   .cf-reopen .cfr-text{display:inline;}
   .cf-reopen .cfr-full{display:none;}
 }
+
+/* WhatsApp in Kiwami blue + whitish borders on both floating buttons */
+.wa-float{
+  background:var(--blue);
+  color:#fff;
+  border:1.5px solid rgba(255,255,255,.35);
+  box-shadow:0 4px 14px rgba(21,43,94,.45);
+}
+.wa-float:hover{
+  background:var(--blue-dark);
+  box-shadow:0 10px 28px rgba(21,43,94,.55);
+}
+.cf-reopen{
+  border:1.5px solid rgba(255,255,255,.35);
+}
 </style>
 </head>
 
@@ -222,7 +237,7 @@ footer{background:var(--ink);padding:64px 6vw 32px;}
 </a>
 
 <button class="cf-reopen" onclick="cfReopenManual()" aria-label="Need help choosing a course?">
-  🤔 <span class="cfr-full">Need help choosing a course?</span><span class="cfr-text">Find My Course</span>
+   <span class="cfr-full">Need help choosing a course?</span><span class="cfr-text">Find My Course</span>
 </button>
 
 <body>

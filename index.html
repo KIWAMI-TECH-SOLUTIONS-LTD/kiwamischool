@@ -645,6 +645,70 @@ a.sm-item:hover u{color:#fff}
 .card:hover{background:#f3f5f9;border-color:#aebbd0;box-shadow:0 18px 50px rgba(21,43,94,.14)}
 .card-bottom{border-top-color:#cdd6e4}
 .card .pill,.card .learn-more{background:#fff}
+
+/* close the gap between marquee and topbar */
+.student-marquee{
+  height:37px;            /* fixed height, matches the topbar's top:37px offset */
+  padding:0;
+  display:flex;
+  align-items:center;
+  border-bottom:0;        /* removes the thin gold line */
+  box-sizing:border-box;
+}
+.topbar{
+  margin-top:-1px;        /* tucks 1px under the marquee so no seam can show */
+  padding-top:11px;       /* keeps the text where it was */
+}
+
+/* ===== Smaller logo ===== */
+.logo{font-size:21px;letter-spacing:.05em}
+@media(max-width:1100px){.logo{font-size:19px}}
+@media(max-width:640px){.logo{font-size:17px}}
+
+/* ===== Smaller course cards (narrower and shorter) ===== */
+.course-listing{
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));  /* 4 per row on desktop instead of 3 */
+  gap:16px;
+}
+.card{padding:16px;border-radius:18px}
+
+/* image: shorter, and the negative margin matches the new padding */
+.card-thumb{
+  flex:0 0 120px;height:120px;min-height:120px;
+  margin:-16px -16px 12px;
+  border-radius:16px 16px 0 0;
+}
+
+.card-tagrow{min-height:18px;margin-bottom:8px}
+.tag{font-size:9px;padding:2px 7px}
+.card-title{font-size:15px;margin-bottom:6px;line-height:1.25}
+.card-desc{font-size:12.5px;line-height:1.5;margin-bottom:12px}
+.card-pills{gap:6px;margin-bottom:12px}
+.pill{font-size:11px;padding:3px 8px}
+.card-bottom{padding-top:12px;gap:8px}
+.learn-more,.enroll{font-size:12px;padding:8px 10px}
+
+/* phones: one card per row */
+@media(max-width:480px){
+  .course-listing{grid-template-columns:1fr}
+}
+
+/* WhatsApp button in Kiwami blue */
+.wa-float{
+  background:var(--blue);
+  color:#fff;
+  border:1.5px solid rgba(255,255,255,.35);   /* keeps it visible on the dark hero */
+  box-shadow:0 4px 14px rgba(21,43,94,.45);
+}
+.wa-float:hover{
+  background:var(--blue-dark);
+  box-shadow:0 10px 28px rgba(21,43,94,.55);
+}
+
+/* Need help button: same whitish border as WhatsApp */
+.cf-reopen{
+  border:1.5px solid rgba(255,255,255,.35);
+}
 </style>
 </head>
 <body>

@@ -193,6 +193,44 @@ footer{background:var(--ink);padding:40px 6vw 28px}
 .course-listing .card:hover{background:#f3f5f9;border-color:#aebbd0;box-shadow:0 18px 50px rgba(21,43,94,.14)}
 .course-listing .card-bottom{border-top-color:#cdd6e4}
 .course-listing .card .pill,.course-listing .card .learn-more{background:#fff}
+
+/* WhatsApp in Kiwami blue with a whitish border */
+.wa-float{
+  background:var(--blue);
+  color:#fff;
+  border:1.5px solid rgba(255,255,255,.35);
+  box-shadow:0 4px 14px rgba(21,43,94,.45);
+}
+.wa-float:hover{
+  background:var(--blue-dark);
+  box-shadow:0 10px 28px rgba(21,43,94,.55);
+}
+
+/* ===== Smaller course cards (same reduction as homepage) ===== */
+.course-listing{
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));  /* 4 per row on desktop */
+  gap:16px;
+}
+.card{border-radius:18px}
+
+/* image: shorter */
+.card-thumb{height:120px;font-size:36px}
+
+/* text area: tighter padding and type */
+.card-body{padding:16px}
+.card-top{margin-bottom:8px}
+.tag{font-size:9px;padding:2px 7px}
+.card-title{font-size:15px;margin-bottom:6px;line-height:1.25}
+.card-desc{font-size:12.5px;line-height:1.5;margin-bottom:12px}
+.card-pills{gap:6px;margin-bottom:12px}
+.pill{font-size:11px;padding:3px 8px}
+.card-bottom{padding-top:12px;gap:8px}
+.learn-more,.enroll{font-size:12px;padding:8px 10px}
+
+/* phones: one card per row */
+@media(max-width:480px){
+  .course-listing{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
