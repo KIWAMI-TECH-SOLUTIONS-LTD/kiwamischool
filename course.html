@@ -20,7 +20,7 @@ body{font-family:var(--font);color:var(--ink);background:var(--surface);overflow
 
 /* ─ NAV ─ */
 nav{background:var(--surface);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);padding:0 6vw;display:flex;align-items:center;justify-content:space-between;height:60px;}
-.logo{font-family:var(--font2);font-size:17px;font-weight:900;letter-spacing:.04em;color:var(--blue-dark);text-decoration:none;display:flex;align-items:center;gap:10px;}
+.logo{font-family:var(--font2);font-size:15px;font-weight:900;letter-spacing:.04em;color:var(--blue-dark);text-decoration:none;display:flex;align-items:center;gap:10px;}
 .nav-links{display:flex;align-items:center;gap:32px;list-style:none;}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;transition:color .2s;}
 .nav-links a:hover{color:var(--blue);}
@@ -481,7 +481,7 @@ function renderCourse(c) {
             <div class="ch-meta-item">📅 <strong>${c.cohort}</strong></div>
             <div class="ch-meta-item">🖥 <strong>${c.mode}</strong></div>
             <div class="ch-meta-item">
-              <span class="rating-val">${c.rating}</span>
+              <span class="rating-val">${c.rating}</span> 
               <div class="stars">${stars(c.rating)}</div>
               <span class="rating-count">(${c.reviews} reviews)</span>
             </div>
@@ -491,7 +491,7 @@ function renderCourse(c) {
           <div class="course-card">
             ${heroPriceBlock}
             <div class="cc-price-note">Full course · All materials included</div>
-            <a href="${enrollHref}" class="btn-enroll">Contact Us to Enroll →</a>
+            <a href="${enrollHref}" class="btn-enroll"> Enroll →</a>
             <div class="cc-details">
               <div class="cc-detail"><span class="cc-detail-label">Duration</span><span class="cc-detail-val">${c.duration}</span></div>
               <div class="cc-detail"><span class="cc-detail-label">Next Cohort</span><span class="cc-detail-val">${c.cohort}</span></div>

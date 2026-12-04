@@ -765,6 +765,25 @@ footer{border-top:4px solid var(--yellow);}
 @media(max-width:640px){
   .wa-float{height:38px;min-width:116px;padding:0 14px;font-size:12px;bottom:60px}
 }
+
+/* === Header back to original size === */
+.student-marquee{height:37px;padding:0;border-bottom:0}
+.sm-item{font-size:12.5px;padding:0 48px}
+
+.topbar{margin-top:0;padding:10px 16px;font-size:12px;line-height:1.5}
+
+nav{height:50px;padding:0 6vw}
+.logo{font-size:17px;letter-spacing:.04em}
+
+@media(max-width:640px){
+  .topbar{font-size:11px;padding:9px 14px}
+  nav{height:50px;padding:0 5vw}
+  .logo{font-size:15px}
+}
+.card .learn-more{background:var(--blue);color:#fff;border-color:var(--blue)}
+.card .learn-more:hover{background:var(--blue-dark)}
+
+nav{height:50px}
 </style>
 </head>
 <body>
@@ -1104,9 +1123,8 @@ function cardHTML(c){
         ${toolPill}
       </div>
       <div class="card-bottom">
-        <div class="card-actions">
+          <div class="card-actions">
           <a href="course.html?id=${c.id}" class="learn-more">Learn More</a>
-          <a href="contact.html?course=${c.id}" class="enroll">Enroll →</a>
         </div>
       </div>
     </div>`;

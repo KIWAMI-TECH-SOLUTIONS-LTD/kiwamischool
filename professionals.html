@@ -18,8 +18,8 @@ body{font-family:var(--font);color:var(--ink);background:var(--surface);overflow
 a:focus-visible,button:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
 
 /* nav */
-nav{background:var(--surface);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);padding:0 6vw;display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-family:var(--font2);font-size:17px;font-weight:900;letter-spacing:.04em;color:var(--blue-dark);text-decoration:none}
+nav{background:var(--surface);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);padding:0 6vw;display:flex;align-items:center;justify-content:space-between;height:50px}
+.logo{font-family:var(--font2);font-size:15px;font-weight:900;letter-spacing:.04em;color:var(--blue-dark);text-decoration:none}
 .nav-links{display:flex;gap:28px;list-style:none}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;transition:color .2s}
 .nav-links a:hover{color:var(--blue)}
@@ -143,7 +143,7 @@ footer{background:var(--ink);padding:40px 6vw 28px}
 .card-actions{width:100%}
 .card-actions .learn-more,.card-actions .enroll{flex:1;text-align:center}
 .logo{font-size:24px;letter-spacing:.06em}
-@media(max-width:960px){.logo{font-size:19px}}
+@media(max-width:960px){.logo{font-size:15px}}
 
 /* WhatsApp button: same as homepage */
 .wa-float{background:#25D366;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 6px 24px rgba(37,211,102,.45)}
@@ -240,6 +240,14 @@ footer{background:var(--ink);padding:40px 6vw 28px}
 }
 .wa-float svg{width:22px;height:22px;flex-shrink:0}
 @media(max-width:640px){.wa-float{padding:16px;border-radius:50%;bottom:20px;right:20px}}
+
+/* Learn More buttons: solid blue */
+.course-listing .card .learn-more{background:var(--blue);color:#fff;border-color:var(--blue)}
+.course-listing .card .learn-more:hover{background:var(--blue-dark);border-color:var(--blue-dark)}
+
+/* Logo: same size as index */
+.logo{font-size:17px;letter-spacing:.04em}
+@media(max-width:640px){.logo{font-size:15px}}
 </style>
 </head>
 <body>
@@ -312,9 +320,8 @@ function cardHTML(c){
       <div class="card-title">${c.title}</div>
       <div class="card-desc">${c.tagline||''}</div>
       <div class="card-pills"><span class="pill">⏱ ${c.duration||''}</span><span class="pill">📅 ${cohortLabel(c)}</span>${tool}</div>
-      <div class="card-bottom"><div class="card-actions">
+        <div class="card-bottom"><div class="card-actions">
         <a href="course.html?id=${c.id}" class="learn-more">Learn More</a>
-        <a href="contact.html?course=${c.id}" class="enroll">Enroll →</a>
       </div></div>
     </div>
   </div>`;
